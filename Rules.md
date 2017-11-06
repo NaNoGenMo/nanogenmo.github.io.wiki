@@ -1,9 +1,7 @@
-# Rules
-
-## The Goal
+# The Goal
 Spend the month of November writing code that generates a novel of 50k+ words. This is in the spirit of National Novel Writing Month's interesting definition of a novel as 50,000 words of fiction.
 
-## The Rules
+# The Rules
 The only rule is that you share at least one novel and also your source code at the end.
 
 The source code does not have to be licensed in a particular way, so long as you share it. The code itself does not need to be on GitHub, either. We're just using this repo as a place to organize the community. (Convenient because many programmers have GitHub accounts and the Issues section works like a forum with excellent syntax highlighting.)
@@ -14,10 +12,10 @@ Please try to respect copyright. We're not going to police it, as ultimately it'
 
 This activity starts at 12:01am GMT on Nov 1st and ends at 12:01am GMT Dec 1st.
 
-## How to Participate
+# How to Participate
 Open an issue on the edition's repo and declare your intent to participate. If you already have some inkling of the kind of project you'll be doing, please title your issue accordingly. You may continually update the issue as you work over the course of the month. Feel free to post dev diaries, sample output, etc.
 
 Also feel free to comment on other participants' issues.
 
-## Admins
+# Admins
 Official admins for NaNoGenMo are @dariusk and @hugovk. We'll be doing our best to keep the issues section well organized and tagged.
